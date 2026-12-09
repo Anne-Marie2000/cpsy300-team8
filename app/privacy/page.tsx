@@ -11,9 +11,7 @@ export default function PrivacyPage() {
       <Link className="text-sm underline" href="/">← Dashboard</Link>
       <h1 className="text-3xl font-bold">Privacy</h1>
 
-      <p className="rounded border border-amber-300 bg-amber-50 p-3 text-sm">
-        Ziya Mahesaniya, Anne-Marie Dorscht, Sagal Mohamed
-      </p>
+      
 
       <p>
         This site is run by Team 8 Ziya Mahesaniya, Anne-Marie Dorscht, Sagal Mohamed a student project at SAIT. Run as a business in Alberta, it would be subject to
