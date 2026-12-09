@@ -1,3 +1,6 @@
+// CPSY 300 Team Project, Phase 3 — GIVEN TEMPLATE. YOUR TEAM COMPLETES IT.
+// Replace EVERY [square-bracket] part with your own words, then delete the yellow box at the top.
+// The brief (step 10) says what each part must say, and the report explains which law applies.
 import Link from "next/link";
 
 export const metadata = { title: "Privacy" };
@@ -9,11 +12,12 @@ export default function PrivacyPage() {
       <h1 className="text-3xl font-bold">Privacy</h1>
 
       <p className="rounded border border-amber-300 bg-amber-50 p-3 text-sm">
-        team8 (Ziya Mahesaniya,Anne-Marie Dorscht, Sagal Mohamed)
+        Ziya Mahesaniya, Anne-Marie Dorscht, Sagal Mohamed
       </p>
 
       <p>
-        . PIPA would apply because it covers how private-sector organizations in Alberta collect, use and disclose personal information. PIPEDA would also apply because information crosses provincial and national borders, since reviews are stored in the United States and sign-in is handled by GitHub
+        This site is run by Team 8 Ziya Mahesaniya, Anne-Marie Dorscht, Sagal Mohamed a student project at SAIT. Run as a business in Alberta, it would be subject to
+        Alberta&apos;s Personal Information Protection Act (PIPA) and Canada&apos;s PIPEDA . PIPA would apply because it covers how private-sector organizations in Alberta collect, use and disclose personal information. PIPEDA would also apply because information crosses provincial and national borders, since reviews are stored in the United States and sign-in is handled by GitHub.
       </p>
 
       <section className="space-y-1">
